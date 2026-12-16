@@ -19,30 +19,36 @@
 <body>
 <header>
   <h1>MEMORIA</h1>
-  <p>Privacy Policy · Effective 15 December 2026</p>
+  <p>Privacy Policy · Effective 16 December 2026</p>
 </header>
 <main>
   <div class="box">
     <p><b>In short:</b> Memoria keeps what you save on your own computer, and in a folder of your own if you choose one. It has no servers and no accounts. It does not collect, track, sell or share your data, and it sends nothing to the developer. The one optional exception to "nothing leaves your computer" is Claude summaries, which work only if you add your own Anthropic API key (see Summaries).</p>
   </div>
+
   <h2>What Memoria stores</h2>
   <p>When you choose to save a page or link, Memoria stores the item you saved: its title, link, type, short summary, keywords, your category and rating, your notes, and the date. It also stores the categories you create and your settings.</p>
+
   <h2>Where it is stored</h2>
   <ul>
     <li>In your browser's local extension storage on your computer.</li>
     <li>If you choose a folder (for example inside Google Drive or iCloud Drive), in a file named <code>memory-vault.json</code> in that folder. Any syncing of that folder is done by the storage service you chose (such as Google Drive), under that service's own terms. Memoria does not send it anywhere itself.</li>
   </ul>
+
   <h2>When Memoria reads web pages</h2>
   <ul>
     <li>Memoria reads a page only when you ask it to: when you click the Memoria icon, press its shortcut, or use "Save to Memoria" from the right-click menu. It then reads that page's title, description and text to fill in the summary and keywords.</li>
     <li>If you allow it, Memoria can fill in details for links you saved from your phone by briefly opening each link in a background tab. This happens only when you click Import from iPhone, Review or Save all, and only for those links.</li>
-    <li>When you click "Summary" on a saved item, Memoria opens that item's link in a background tab to read its text (for a YouTube video, its transcript), then closes the tab.</li>
+    <li>When you click "Summary" on a saved item, Memoria opens that item's link in a background tab to read its text (for a YouTube video, its transcript), then closes the tab. If the item is a post that links to an article or video, Memoria also opens that link in the same background tab to read it.</li>
     <li>Memoria does not monitor your browsing and does not read any page you have not asked it to save.</li>
   </ul>
+
   <h2>Summaries</h2>
   <p>Summaries are written by the AI built into Google Chrome (Gemini Nano), which runs on your own computer. The text of the item is not sent to the developer or to any AI service. Chrome may download its AI model the first time; that is handled by Chrome itself. <br><br><b>Optional: Claude.</b> If you add your own Anthropic API key in the summary page's AI settings, summaries are written by Claude instead: the text of the item you are summarizing is sent to Anthropic's API (api.anthropic.com) for that purpose only, under your own Anthropic account. Your key is stored only in this browser on this computer; it is not included in your Memoria database, your backups or your Drive folder. Remove the key in AI settings to go back to Chrome's built-in AI.<br><br>Each summary is stored with the item, and a PDF copy is saved in a "Memoria Summaries" subfolder of the folder you chose for Memoria (or in your Downloads if you have not chosen one).</p>
+
   <h2>Files from your iPhone</h2>
   <p>The optional "Save to Memoria" iPhone shortcut writes the links you share into small files in your own iCloud Drive. Memoria reads these files from the folder you connect with "Import from iPhone" (or the files you pick yourself), and moves each file it has handled into a subfolder of that folder named "Imported by Memoria". If your Memoria folder contains a subfolder named "iPhone Inbox", Memoria also reads link files placed there, and removes each one once you have saved or discarded it. These files never leave your own storage.</p>
+
   <h2>What Memoria does not do</h2>
   <ul>
     <li>No analytics, advertising, tracking or fingerprinting.</li>
@@ -50,19 +56,24 @@
     <li>No sale or transfer of your data, and no use of it for any purpose other than saving, summarizing and showing you your own items.</li>
     <li>No remote code: everything Memoria runs is included in the extension.</li>
   </ul>
+
   <h2>Your control</h2>
   <p>You can edit or delete any item at any time, export everything (backup, spreadsheet or list), or remove Memoria entirely. Removing the extension deletes its browser storage. A folder you chose keeps your <code>memory-vault.json</code> file until you delete it.</p>
+
   <h2>Permissions, and why</h2>
   <ul>
     <li><b>activeTab, scripting</b>: to read the page you are saving, only when you click to save it.</li>
     <li><b>contextMenus</b>: for the "Save to Memoria" right-click option.</li>
     <li><b>storage, unlimitedStorage</b>: to keep your saved items on your computer.</li>
-    <li><b>Optional access to websites</b>: requested only if you want Memoria to fill in details for links saved from your phone, or to write a summary of an item, and used only for those links.</li>
+    <li><b>Optional access to websites</b>: requested only if you want Memoria to fill in details for links saved from your phone, or to write a summary of an item, and used only for those links and the links inside a post you summarize.</li>
   </ul>
+
   <h2>Children</h2>
   <p>Memoria is not directed at children and collects no personal information from anyone.</p>
+
   <h2>Changes</h2>
   <p>If this policy changes, the new version will be posted here with a new effective date.</p>
+
   <h2>Contact</h2>
   <p>Questions: <a href="mailto:ofer1shamir@gmail.com">ofer1shamir@gmail.com</a></p>
   <p><small>Memoria — Digital Memory Vault</small></p>
